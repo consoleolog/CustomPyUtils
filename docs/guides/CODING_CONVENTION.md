@@ -42,7 +42,7 @@ import sys
 # 2. 서드파티 라이브러리
 import requests
 
-# 3. 내부 모듈 (src/)
+# 3. 내부 모듈 (utils/)
 from src.utils import helper
 ```
 

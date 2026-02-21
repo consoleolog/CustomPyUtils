@@ -67,7 +67,7 @@ uv run pre-commit install
 ### 실행
 
 ```bash
-uv run python src/main.py
+uv run python utils/main.py
 ```
 
 ### Lint / Format
@@ -100,7 +100,7 @@ uv run pytest -m "not slow"
 ### 보안 분석
 
 ```bash
-uv run bandit -c bandit.yaml -r src/
+uv run bandit -c bandit.yaml -r utils/
 ```
 
 ---

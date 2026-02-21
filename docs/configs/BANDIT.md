@@ -18,17 +18,17 @@ uv sync --dev
 ### 기본 실행 (설정 파일 사용)
 
 ```bash
-uv run bandit -c bandit.yaml -r src/
+uv run bandit -c bandit.yaml -r utils/
 ```
 
 ### 심각도·신뢰도 필터링
 
 ```bash
 # MEDIUM 이상 심각도만 보고
-uv run bandit -c bandit.yaml -r src/ -l
+uv run bandit -c bandit.yaml -r utils/ -l
 
 # HIGH 심각도만 보고
-uv run bandit -c bandit.yaml -r src/ -ll
+uv run bandit -c bandit.yaml -r utils/ -ll
 ```
 
 > `-l` 옵션을 추가할수록 최소 심각도가 높아집니다.
@@ -38,10 +38,10 @@ uv run bandit -c bandit.yaml -r src/ -ll
 
 ```bash
 # JSON 출력 (CI 파이프라인 연동용)
-uv run bandit -c bandit.yaml -r src/ -f json -o bandit-report.json
+uv run bandit -c bandit.yaml -r utils/ -f json -o bandit-report.json
 
 # 화면 출력 (기본)
-uv run bandit -c bandit.yaml -r src/ -f screen
+uv run bandit -c bandit.yaml -r utils/ -f screen
 ```
 
 ---
@@ -50,7 +50,7 @@ uv run bandit -c bandit.yaml -r src/ -f screen
 
 ```yaml
 targets:
-  - src                 # 분석 대상 디렉토리
+  - utils                 # 분석 대상 디렉토리
 
 exclude_dirs:
   - .venv

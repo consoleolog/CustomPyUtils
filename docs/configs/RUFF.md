@@ -401,7 +401,7 @@ items = [1, 2, 3]
 ruff check .
 
 # 특정 파일 검사
-ruff check main.py
+ruff check __init__.py
 
 # 자동 수정 가능한 오류 수정
 ruff check --fix .
@@ -414,7 +414,7 @@ ruff check --fix .
 ruff format .
 
 # 특정 파일 포맷
-ruff format main.py
+ruff format __init__.py
 
 # 변경 사항 미리보기 (실제 수정 없음)
 ruff format --diff .
