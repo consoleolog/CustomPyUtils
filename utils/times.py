@@ -29,7 +29,7 @@ def parse_timeframe(timeframe: str) -> timedelta:
     }
 
     for pattern, func in patterns.items():
-        match = re.match(pattern, timeframe.lower())
+        match = re.search(pattern, timeframe.lower())
         if match:
             return func(match.group(1))
 
